@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wondering Photographer - Travel Photography Prints</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+    Added ARIA labels for better accessibility ref https://www.w3docs.com/snippets/html/what-is-aria-label-and-how-to-use-it.html
+    Improved button accessibility
+    Enhanced focus states for keyboard navigation
+    Used CSS Grid for photo gallery layout
+    Added comments in CSS for clarity-->
+<body>
+    <header>
+        <div class="header-left">
+            <img src="TheDivider.png" alt="The Wondering Photographer Logo">
+        </div>
+        <h1>The Wondering Photographer </h1>
+        <div class="header-right">
+            <a href="checkout.html" class="card-button" aria-label="View shopping cart, 0 items"> 
+                View cart (0) 
+                <img src="shopping.svg" alt="Shopping cart icon" width="24" height="24">
+            </a>
+        </div>
+    </header>
+
+    <!-- Main content area with ARIA labels for better accessibility -->
+    <main>
+        <h2>Buy Travel Memory</h2>
+        
+        <section class="photo-gallery" aria-label="Travel Photography Prints for Sale">
+            <figure>
+                <img src="OceanPhoto.jpg" alt="Ocean view from Greenland coast with crystal clear water" width="300" height="200">
+                <figcaption>
+                    This was from a fabulous trip to the coast of Greenland with my family. 
+                    The water was lovely - but very cold!
+                </figcaption>
+                <button type="button" aria-label="Add Ocean photo to basket">Add to basket</button>
+            </figure>
+
+            <figure>
+                <img src="BridgePhoto.jpg" alt="Golden Gate Bridge in San Francisco" width="300" height="200">
+                <figcaption>
+                    A picture of the Golden Gate Bridge. San Francisco! San Francisco!
+                </figcaption>
+                <button type="button" aria-label="Add Bridge photo to basket">Add to basket</button>
+            </figure>
+
+            <figure>
+                <img src="ValleyPhoto.jpg" alt="River valley in Greenland where glacier used to be" width="300" height="200">
+                <figcaption>
+                    Another great photo from Greenland. It's a river valley where a glacier used to be.
+                </figcaption>
+                <button type="button" aria-label="Add Valley photo to basket">Add to basket</button>
+            </figure>
+
+            <figure>
+                <img src="WaterfallPhoto.jpg" alt="Peaceful waterfall with cascading water" width="300" height="200">
+                <figcaption>
+                    The waterfall made such a lovely sound. I could have fallen asleep!
+                </figcaption>
+                <button type="button" aria-label="Add Waterfall photo to basket">Add to basket</button>
+            </figure>
+        </section>
+    </main>
+
+<!-- Footer with navigation links -->
+    <footer>
+        
+        <nav aria-label="Footer navigation">
+            
+                <a href="#">Home</a>
+                <a href="#">Blog</a>
+                <a href="#">About me</a>
+
+        <p>&copy; 2018 The Wondering Photographer</p>
+        <footer class="site-footer" role="contentinfo">
+           
+        </nav>
+    </footer>
+</body>
+
+</html>
+   
+
+  
+    
